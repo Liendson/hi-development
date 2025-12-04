@@ -1,0 +1,109 @@
+.section-title {
+  color: var(--white-color);
+  background-color: var(--secondary-color);
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  align-items: center;
+  padding-top: 5em;
+  padding-bottom: 5em;
+  .title {
+    font-size: 5em;
+  }
+  .subtitle {
+    font-size: 2em;
+  }
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.card {
+  width: 50%;
+  margin: 3em;
+  .card-image {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+    background-repeat: round;
+    height: 25em;
+    max-height: 25em;
+    border-top-left-radius: 2em;
+    border-top-right-radius: 2em;
+  }
+
+  .custom-btn {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 1em 3em;
+    border: none;
+    cursor: pointer;
+    border-top-left-radius: 1em;
+    border-bottom-right-radius: 1em;
+    transition: all 0.3s ease;
+
+    &:hover {
+      filter: brightness(1.15);
+      transform: scale(1.2);
+      transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      background: var(--secondary-color);
+    }
+  }
+
+  .card-texto h2 {
+    font-size: 28px;
+    margin: 0;
+  }
+
+  .card-texto p {
+    margin: 10px 0 20px;
+  }
+
+  .card-img img {
+    max-width: 260px;
+    height: auto;
+  }
+
+  .card-bottom {
+    background: var(--secondary-color);
+    padding: 25px 40px;
+    color: var(--white-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom-left-radius: 2em;
+    border-bottom-right-radius: 2em;
+  }
+
+  .card-bottom button {
+    padding: 12px 24px;
+    background: transparent;
+    border: 2px solid var(--white-color);
+    color: var(--white-color);
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  @media(max-width: 700px) {
+    .card-top {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .card-img img {
+      margin-top: 20px;
+    }
+
+    .card-bottom {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+}

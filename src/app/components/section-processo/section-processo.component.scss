@@ -1,0 +1,81 @@
+.section-title {
+  color: var(--primary-color);
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  align-items: center;
+  padding-top: 5em;
+  padding-bottom: 5em;
+  .title {
+    font-size: 5em;
+  }
+  .subtitle {
+    font-size: 2em;
+  }
+}
+
+.d-flex {
+  display: flex;
+  align-items: center;
+}
+
+fa-icon {
+  color: var(--primary-color);
+  font-size: 2.5em;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.steps {
+  display: flex;
+  width: 100%;
+  color: var(--white-color);
+}
+
+.step-card {
+  flex: 1;
+  padding: 1rem 1rem 2rem;
+  position: relative;
+  text-align: center;
+}
+
+.step-card {
+  h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  p {
+    line-height: 1.4rem;
+  }
+  &:nth-child(1) {
+    background: var(--primary-color);
+  }
+  &:nth-child(2) {
+    background: var(--secondary-color);
+  }
+  &:nth-child(3) {
+    background: var(--tertiary-color);
+  }
+}
+
+.dot {
+  position: absolute;
+  top: 50%;
+  right: -2.5em;
+  transform: translateY(-50%);
+  width: 5em;
+  height: 5em;
+  background: var(--white-color);
+  border-radius: 50%;
+  z-index: 5;
+}
+
+.step-card:last-child .dot {
+  display: none;
+}

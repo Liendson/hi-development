@@ -1,0 +1,15 @@
+.section-title {
+  color: var(--white-color);
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  align-items: center;
+  padding-top: 2em;
+  padding-bottom: 2em;
+  .title {
+    font-size: 5em;
+  }
+  .subtitle {
+    font-size: 2em;
+  }
+}

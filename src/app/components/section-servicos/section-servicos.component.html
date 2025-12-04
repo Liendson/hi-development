@@ -1,0 +1,23 @@
+@if (title()) {
+  <div class="section-title">
+    <div class="subtitle">{{ title() }}</div>
+  </div>
+}
+<div class="section-content">
+  <div class="content-title">{{ contentTitle() }}</div>
+  <div class="content-subtitle">{{ contentSubtitle() }}</div>
+  <div class="content-cards">
+    @for (item of cardItems(); track $index) {
+      <div class="card">
+        <div class="slide slide1">
+          <div class="content">
+            <div class="icon">
+              <h3>{{ item.title }}
+              </h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

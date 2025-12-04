@@ -1,1 +1,67 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  font-family: "digitale-semibold";
+  font-size: 1em;
+  --primary-color: #9d10ff;
+  --secondary-color: #8004d8;
+  --tertiary-color: #4b0082;
+  --white-color: #fff;
+  --gray-color: #efefef;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+body {
+  margin: 0;
+  background: var(--gray-color);
+}
+
+::-webkit-scrollbar {
+  width: 0.5em;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--gray-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: transparent;
+}
+
+@font-face {
+  font-family: "digitale-semibold";
+  src: url("assets/fonts/Digitale-Semibold.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "digitale-extrabold";
+  src: url("assets/fonts/Digitale-Extrabold.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "digitale-light";
+  src: url("assets/fonts/Digitale-Light.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "digitale";
+  src: url("assets/fonts/Digitale-Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}

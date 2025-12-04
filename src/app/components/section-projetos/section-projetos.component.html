@@ -1,0 +1,17 @@
+<div class="section-title">
+  <div class="subtitle">{{ title() }}</div>
+</div>
+<div class="cards">
+  @for (card of cards; track card.title) {
+    <div class="card">
+      <div class="card-image" [ngStyle]="{ 'background-image': 'url(' + card.image + ')' }"></div>
+      <div class="card-bottom">
+        <div>
+          <strong>{{ card.title }}</strong><br />
+          {{ card.subtitle }}
+        </div>
+        <button class="custom-btn">VISITAR PROJETO</button>
+      </div>
+    </div>
+  }
+</div>

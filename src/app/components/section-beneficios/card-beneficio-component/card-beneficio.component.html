@@ -1,0 +1,23 @@
+<div class="d-flex justify-content-center flex-1">
+  <div class="card">
+    <div class="slide slide1">
+      <div class="content">
+        <div class="icon">
+          <h3>
+            @if (card().icon) {
+              <fa-icon *ngIf="card().icon" [icon]="card().icon"></fa-icon>
+            }
+            {{ card().title }}
+          </h3>
+        </div>
+      </div>
+    </div>
+    @if (card().content) {
+      <div class="slide slide2">
+        <div class="content">
+          <p>{{ card().content }}</p>
+        </div>
+      </div>
+    }
+  </div>
+</div>
