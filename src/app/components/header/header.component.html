@@ -1,0 +1,17 @@
+<header>
+  <div class="menu-header">
+    <img class="img-logo" [src]="logoPath()" alt="logo-hi-development">
+    <nav>
+      <ul>
+        @for (item of menuItems(); track $index) {
+          <li><a [href]="item.href">{{ item.text }}</a></li>
+        }
+      </ul>
+    </nav>
+  </div>
+  <div class="content-header">
+    <div class="title">{{ title() }} </div>
+    <div class="subtitle">{{ subtitle() }}.</div>
+    <button class="custom-btn" (click)="doButtonAction()">{{ btnText() }}</button>
+  </div>
+</header>
