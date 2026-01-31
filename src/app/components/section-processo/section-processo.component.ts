@@ -1,5 +1,6 @@
 import { Component, input } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
+import { faAnglesRight } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
   selector: 'app-section-processo',
@@ -11,6 +12,7 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 export class SectionProcessoComponent {
 
   public title = input<string>("");
+  public faAnglesRight = faAnglesRight;
   public contentList = [
     {
       id: 'Passo 1',
